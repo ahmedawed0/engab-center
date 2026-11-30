@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://enjabmedical.com/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://enjabmedical.com/services/gynecology/</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://enjabmedical.com/services/pregnancy-care/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://enjabmedical.com/services/fertility-ivf/</loc>
@@ -23,5 +23,9 @@
   <url>
     <loc>https://enjabmedical.com/services/aesthetic-gynecology/</loc>
     <lastmod>2026-10-16</lastmod>
+  </url>
+  <url>
+    <loc>https://enjabmedical.com/5d-ultrasound/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>
