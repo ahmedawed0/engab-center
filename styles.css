@@ -327,3 +327,9 @@ svg.lucide{stroke-width:1.6}
 .video-launch-label{position:relative;z-index:1;background:#222b;color:#fff;padding:.8rem 1.1rem;border-radius:999px;font-weight:600;display:flex;gap:.55rem;align-items:center}
 .video-launch-label span{color:#fff;background:#c00;padding:.35rem .65rem;border-radius:7px}
 .video-launch:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+
+/* Preserve readable contrast for the light landline card and in-copy links. */
+.contact-section .landline-contact{background:var(--background);color:var(--deep)}
+.contact-section .landline-contact .contact-phone,.contact-section .landline-contact h3,.contact-section .landline-contact p{color:var(--deep)}
+.contact-section .landline-contact > svg{color:var(--primary)}
+.sp-copy-section p a,.sp-copy-section li a{text-decoration:underline;text-underline-offset:0.15em}
