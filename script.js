@@ -34,3 +34,20 @@ document.addEventListener("click", (event) => {
     });
   }
 });
+
+// Load YouTube's player only after a deliberate visitor action; retain a plain link fallback.
+document.addEventListener('click', function(event){
+  const link=event.target.closest && event.target.closest('a.video-launch[data-video]');
+  if(!link || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const id=link.dataset.video;
+  if(!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+  event.preventDefault();
+  const player=document.createElement('iframe');
+  player.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1';
+  player.title=link.dataset.videoTitle || 'فيديو مركز إنجاب';
+  player.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  player.allowFullscreen=true;
+  player.referrerPolicy='strict-origin-when-cross-origin';
+  link.replaceWith(player);
+  player.focus();
+});
